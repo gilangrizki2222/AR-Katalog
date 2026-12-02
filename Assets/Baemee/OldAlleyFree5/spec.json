@@ -1,0 +1,544 @@
+{
+  "assets": [
+    {
+      "id": "wooden_pallet",
+      "owner": "Baemee",
+      "size": [
+        1.2000000476837158,
+        0.800000011920929,
+        0.14579999446868896
+      ],
+      "triangles": 1160,
+      "materials": [
+        {
+          "name": "Baemee_Free5_Dark_Metal",
+          "texture": "free5_Dark_Metal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.7200000286102295,
+          "roughness": 0.6200000047683716,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Wood",
+          "texture": "free5_Wood_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8799999952316284,
+          "alpha": 1,
+          "transparent": false
+        }
+      ],
+      "boxes": [
+        {
+          "name": "coarse_stored_pose",
+          "center": [
+            0.0,
+            0.0,
+            0.07289999723434448
+          ],
+          "size": [
+            1.2000000476837158,
+            0.800000011920929,
+            0.14579999446868896
+          ],
+          "rotation_euler_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "name": "wooden_pallet_Fixed",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hand_truck",
+      "owner": "Baemee",
+      "size": [
+        0.5350000262260437,
+        0.44099998474121094,
+        1.1331915855407715
+      ],
+      "triangles": 1264,
+      "materials": [
+        {
+          "name": "Baemee_Free5_Dark_Metal",
+          "texture": "free5_Dark_Metal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.7200000286102295,
+          "roughness": 0.6200000047683716,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Dull_Steel",
+          "texture": "free5_Dull_Steel_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.800000011920929,
+          "roughness": 0.4000000059604645,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Faded_Teal",
+          "texture": "free5_Faded_Teal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.550000011920929,
+          "roughness": 0.6000000238418579,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Industrial_Gray",
+          "texture": "free5_Industrial_Gray_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.44999998807907104,
+          "roughness": 0.550000011920929,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Rubber",
+          "texture": "free5_Rubber_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.9100000262260437,
+          "alpha": 1,
+          "transparent": false
+        }
+      ],
+      "boxes": [
+        {
+          "name": "coarse_stored_pose",
+          "center": [
+            2.9802322387695312e-08,
+            0.03549998998641968,
+            0.5665957927703857
+          ],
+          "size": [
+            0.5350000262260437,
+            0.44099998474121094,
+            1.1331915855407715
+          ],
+          "rotation_euler_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "name": "hand_truck_Fixed",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hose_reel",
+      "owner": "Baemee",
+      "size": [
+        0.5265462100505829,
+        0.3999623954296112,
+        0.49800002574920654
+      ],
+      "triangles": 3628,
+      "materials": [
+        {
+          "name": "Baemee_Free5_Cream_Band",
+          "texture": "free5_Cream_Band_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.6100000143051147,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Dull_Steel",
+          "texture": "free5_Dull_Steel_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.800000011920929,
+          "roughness": 0.4000000059604645,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Faded_Teal",
+          "texture": "free5_Faded_Teal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.550000011920929,
+          "roughness": 0.6000000238418579,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Industrial_Gray",
+          "texture": "free5_Industrial_Gray_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.44999998807907104,
+          "roughness": 0.550000011920929,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Plastic_Teal",
+          "texture": "free5_Plastic_Teal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.75,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Rubber",
+          "texture": "free5_Rubber_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.9100000262260437,
+          "alpha": 1,
+          "transparent": false
+        }
+      ],
+      "boxes": [
+        {
+          "name": "coarse_stored_pose",
+          "center": [
+            0.053273096680641174,
+            -0.03198118507862091,
+            0.24900001287460327
+          ],
+          "size": [
+            0.5265462100505829,
+            0.3999623954296112,
+            0.49800002574920654
+          ],
+          "rotation_euler_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "name": "hose_reel_Fixed",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "folding_signboard",
+      "owner": "Baemee",
+      "size": [
+        0.5199999809265137,
+        0.5100823640823364,
+        0.8496595621109009
+      ],
+      "triangles": 628,
+      "materials": [
+        {
+          "name": "Baemee_Free5_Cream_Band",
+          "texture": "free5_Cream_Band_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.6100000143051147,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Dark_Metal",
+          "texture": "free5_Dark_Metal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.7200000286102295,
+          "roughness": 0.6200000047683716,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Dull_Steel",
+          "texture": "free5_Dull_Steel_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.800000011920929,
+          "roughness": 0.4000000059604645,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Wood",
+          "texture": "free5_Wood_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.8799999952316284,
+          "alpha": 1,
+          "transparent": false
+        }
+      ],
+      "boxes": [
+        {
+          "name": "coarse_stored_pose",
+          "center": [
+            0.0,
+            0.0,
+            0.42482978105545044
+          ],
+          "size": [
+            0.5199999809265137,
+            0.5100823640823364,
+            0.8496595621109009
+          ],
+          "rotation_euler_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "name": "folding_signboard_Fixed",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outdoor_shoe_rack",
+      "owner": "Baemee",
+      "size": [
+        0.6400000154972076,
+        0.2879999876022339,
+        0.5879999995231628
+      ],
+      "triangles": 1680,
+      "materials": [
+        {
+          "name": "Baemee_Free5_Faded_Teal",
+          "texture": "free5_Faded_Teal_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.550000011920929,
+          "roughness": 0.6000000238418579,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Industrial_Gray",
+          "texture": "free5_Industrial_Gray_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.44999998807907104,
+          "roughness": 0.550000011920929,
+          "alpha": 1,
+          "transparent": false
+        },
+        {
+          "name": "Baemee_Free5_Rubber",
+          "texture": "free5_Rubber_basecolor.png",
+          "color": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "metallic": 0.0,
+          "roughness": 0.9100000262260437,
+          "alpha": 1,
+          "transparent": false
+        }
+      ],
+      "boxes": [
+        {
+          "name": "coarse_stored_pose",
+          "center": [
+            1.4901161193847656e-08,
+            0.0,
+            0.2939999997615814
+          ],
+          "size": [
+            0.6400000154972076,
+            0.2879999876022339,
+            0.5879999995231628
+          ],
+          "rotation_euler_xyz_deg": [
+            0,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "forward": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "name": "outdoor_shoe_rack_Fixed",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

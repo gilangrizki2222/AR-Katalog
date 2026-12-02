@@ -1,0 +1,7 @@
+wooden_pallet: 1,160 triangles
+hand_truck: 1,264 triangles
+hose_reel: 3,628 triangles
+folding_signboard: 628 triangles
+outdoor_shoe_rack: 1,680 triangles
+Total: 8,360 triangles.
+Textures: 8 PNG base-colour images; dimensions: [(512, 512)]

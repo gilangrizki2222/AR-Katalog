@@ -1,0 +1,1 @@
+No third-party stock models, external image textures, fonts, audio, custom scripts or shaders are redistributed. URP shaders are a Unity Registry dependency, not bundled source. Blender is a creation tool, not a redistributed dependency.
